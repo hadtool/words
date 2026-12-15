@@ -168,7 +168,6 @@ ablation
 ablative
 ablaut
 ablaze
-able
 abler
 ablest
 abloom
@@ -225,7 +224,6 @@ abounded
 abounding
 abounds
 about
-above
 abrade
 abraded
 abrades
@@ -329,7 +327,6 @@ abstention
 abstentions
 abstinent
 abstinently
-abstract
 abstracted
 abstractedly
 abstracting
@@ -352,7 +349,6 @@ abundance
 abundances
 abundant
 abundantly
-abuse
 abused
 abuser
 abusers
@@ -425,7 +421,6 @@ accession
 accessions
 accessories
 accessory
-accident
 accidental
 accidentally
 accidents
@@ -488,7 +483,6 @@ accost
 accosted
 accosting
 accosts
-account
 accountability
 accountable
 accountably
@@ -557,7 +551,6 @@ accustomation
 accustomed
 accustoming
 accustoms
-ace
 aced
 acerbic
 acerbically
@@ -569,11 +562,9 @@ acetic
 acetone
 acetones
 acetylene
-ache
 ached
 aches
 achievable
-achieve
 achieved
 achievement
 achievements
@@ -583,7 +574,6 @@ achieves
 achieving
 aching
 achy
-acid
 acidic
 acidification
 acidified
@@ -643,7 +633,6 @@ acquittal
 acquittals
 acquitted
 acquitting
-acre
 acreage
 acreages
 acres
@@ -672,7 +661,6 @@ acted
 acting
 actinic
 actinium
-action
 actions
 activate
 activated
@@ -680,7 +668,6 @@ activates
 activating
 activation
 activator
-active
 actively
 activeness
 actives
@@ -689,12 +676,10 @@ activist
 activists
 activities
 activity
-actor
 actors
 actress
 actresses
 acts
-actual
 actuality
 actualization
 actualize
@@ -723,7 +708,6 @@ acuteness
 acuter
 acutest
 acyclovir
-ad
 adage
 adages
 adagio
@@ -769,7 +753,6 @@ additives
 addled
 addles
 addling
-address
 addressable
 addressed
 addressee
@@ -956,7 +939,6 @@ adulation
 adulator
 adulators
 adulatory
-adult
 adulterant
 adulterate
 adulterated
@@ -976,7 +958,6 @@ adumbrated
 adumbrates
 adumbrating
 adumbration
-advance
 advanced
 advancement
 advancements
@@ -988,7 +969,6 @@ advantaged
 advantageous
 advantageously
 advantages
-advancing
 advent
 adventitious
 advents
@@ -1023,7 +1003,6 @@ advertisers
 advertises
 advertising
 adverts
-advice
 advisability
 advisable
 advisably
@@ -1088,7 +1067,6 @@ affable
 affably
 affair
 affairs
-affect
 affectation
 affectations
 affected
@@ -1183,15 +1161,12 @@ agape
 agate
 agates
 agave
-age
 aged
 ageing
 ageless
 agencies
-agency
 agenda
 agendas
-agent
 agents
 ages
 agglomerate
@@ -1270,7 +1245,6 @@ agorae
 agoraphobia
 agoraphobic
 agrarian
-agree
 agreeable
 agreeably
 agreed
@@ -1286,7 +1260,6 @@ agrochemical
 aground
 agua
 ague
-ah
 aha
 ahead
 ahem
@@ -1304,7 +1277,6 @@ ailing
 ailment
 ailments
 ails
-aim
 aimed
 aiming
 aimless
@@ -1312,9 +1284,6 @@ aimlessly
 aimlessness
 aims
 ain
-ain
-ain
-air
 airbag
 airbags
 airbase
@@ -1416,7 +1385,6 @@ albeit
 albinism
 albino
 albinos
-album
 albumen
 albums
 albumin
@@ -1435,7 +1403,6 @@ alder
 alderman
 aldermen
 alders
-ale
 alembic
 alert
 alerted
@@ -1595,15 +1562,12 @@ almanacs
 almighty
 almond
 almonds
-almost
 alms
 almshouse
 aloft
 aloha
 aloe
 aloes
-aloft
-aloha
 alone
 along
 alongside
@@ -1623,7 +1587,6 @@ alphabets
 alphas
 alpine
 alpinist
-already
 alright
 also
 altar
@@ -1667,8 +1630,6 @@ alumnae
 alumni
 alumnus
 alveolar
-always
-am
 amalgam
 amalgamate
 amalgamated
@@ -1804,7 +1765,6 @@ amortize
 amortized
 amortizes
 amortizing
-amount
 amounted
 amounting
 amounts
@@ -1862,7 +1822,6 @@ amusers
 amuses
 amusing
 amusingly
-an
 anachronism
 anachronisms
 anachronistic
@@ -1979,7 +1938,6 @@ angers
 angina
 angiogram
 angioplasty
-angle
 angled
 angler
 anglers
@@ -1987,7 +1945,6 @@ angles
 angling
 angora
 angrily
-angry
 angst
 angstrom
 anguish
@@ -1997,7 +1954,6 @@ angularity
 anhydrous
 aniline
 animadversion
-animal
 animals
 animate
 animated
@@ -2019,7 +1975,6 @@ anion
 anions
 anise
 aniseed
-ankle
 ankles
 anklet
 anklets
@@ -2083,7 +2038,6 @@ anorak
 anorexia
 anorexic
 another
-answer
 answerable
 answered
 answering
@@ -2172,7 +2126,6 @@ antiphons
 antipodal
 antipode
 antipodes
-antipodes
 antipollution
 antipyretic
 antique
@@ -2214,7 +2167,6 @@ any
 anybody
 anyhow
 anymore
-anyone
 anyplace
 anything
 anytime
@@ -2231,7 +2183,6 @@ apartments
 apathetic
 apathetically
 apathy
-ape
 aped
 apex
 apexes
@@ -2299,7 +2250,6 @@ apparent
 apparently
 apparition
 apparitions
-appeal
 appealed
 appealing
 appealingly
@@ -2344,7 +2294,6 @@ applauded
 applauding
 applauds
 applause
-apple
 applejack
 apples
 appliance
@@ -2358,7 +2307,6 @@ applications
 applicator
 applied
 applies
-apply
 applying
 appoint
 appointed
@@ -2411,7 +2359,6 @@ apprise
 apprised
 apprises
 apprising
-appro
 approach
 approachable
 approached
@@ -2509,11 +2456,9 @@ arboretums
 arbors
 arbour
 arbours
-arc
 arcade
 arcades
 arcane
-arch
 archaeological
 archaeologically
 archaeologist
@@ -2572,7 +2517,6 @@ arduous
 arduously
 arduousness
 are
-area
 areas
 arena
 arenas
@@ -2589,11 +2533,9 @@ argil
 argol
 argon
 argot
-argot
 argots
 arguable
 arguably
-argue
 argued
 arguer
 arguers
@@ -2669,13 +2611,11 @@ armoury
 armpit
 armpits
 arms
-army
 arnica
 aroma
 aromas
 aromatic
 arose
-around
 arousal
 arouse
 aroused
@@ -2706,7 +2646,6 @@ arresting
 arrests
 arrival
 arrivals
-arrive
 arrived
 arrives
 arriving
@@ -2718,7 +2657,6 @@ arrogated
 arrogates
 arrogating
 arrogation
-arrow
 arrowhead
 arrowheads
 arrows
@@ -2731,7 +2669,6 @@ arsenic
 arson
 arsonist
 arsonists
-art
 artefact
 artefacts
 arterial
@@ -2782,7 +2719,6 @@ artwork
 artworks
 arty
 arum
-as
 asbestos
 ascend
 ascendancy
@@ -2824,7 +2760,6 @@ ashtrays
 ashy
 aside
 asides
-ask
 asked
 asker
 askers
@@ -2837,7 +2772,6 @@ asleep
 asocial
 asp
 asparagus
-aspect
 aspects
 aspen
 aspens
@@ -2970,7 +2904,6 @@ assuage
 assuaged
 assuages
 assuaging
-assume
 assumed
 assumes
 assuming
@@ -3039,7 +2972,6 @@ asylums
 asymmetrical
 asymmetrically
 asymmetry
-at
 atavism
 atelier
 ate
@@ -3098,7 +3030,6 @@ attaches
 attaching
 attachment
 attachments
-attack
 attacked
 attacker
 attackers
@@ -3116,7 +3047,6 @@ attempt
 attempted
 attempting
 attempts
-attend
 attendance
 attendances
 attendant
@@ -3154,7 +3084,6 @@ attitudinize
 attorn
 attorney
 attorneys
-attract
 attracted
 attracting
 attraction
@@ -3225,7 +3154,6 @@ august
 augustly
 auk
 auks
-aunt
 aunts
 aura
 aurae
@@ -3370,7 +3298,6 @@ avocado
 avocados
 avocation
 avocations
-avoid
 avoidable
 avoidance
 avoided
@@ -3402,18 +3329,15 @@ award
 awarded
 awarding
 awards
-aware
 awareness
 awash
 away
-awe
 awed
 aweigh
 aweless
 awesome
 awesomely
 awestruck
-awful
 awfully
 awfulness
 awhile
@@ -3438,12 +3362,10 @@ axiomatic
 axiomatically
 axioms
 axis
-axle
 axles
 axolotl
 axon
 axons
-ay
 ayah
 aye
 azalea

@@ -8,3 +8,7 @@ logs/
 
 # Local secrets
 .env
+
+# Local data and environment
+database.json
+.venv/

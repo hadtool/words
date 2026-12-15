@@ -32,7 +32,6 @@ qeri
 qerim
 qhat
 qhats
-qi
 qibla
 qiblas
 qigong
@@ -77,7 +76,6 @@ quade
 quades
 quadplex
 quadplexes
-quadr-
 quadra
 quadrable
 quadragesima
@@ -106,7 +104,6 @@ quadrels
 quadrennial
 quadrennially
 quadrennium
-quadri-
 quadric
 quadriceps
 quadricorn
@@ -163,7 +160,6 @@ quadrupling
 quadruply
 quadrupole
 quadrupoles
-quadrupole
 quaere
 quaeres
 quaestor
@@ -350,9 +346,7 @@ quass
 quassia
 quassias
 quassins
-quass
 quat
-quatch
 quatch
 quats
 quatorzain
@@ -571,7 +565,6 @@ quim
 quims
 quin
 quina
-quina
 quinary
 quinate
 quince
@@ -615,7 +608,6 @@ quinquenniums
 quinquereme
 quinqueremes
 quinquivalent
-quinquennial
 quins
 quinsy
 quint
@@ -659,7 +651,6 @@ quintuplets
 quintuplicate
 quintuplicates
 quintupling
-quintuplicate
 quip
 quipped
 quipper
@@ -722,7 +713,6 @@ quizzing
 quizzical
 quizzicality
 quizzicalness
-quizzical
 quizzically
 quizzer
 quizzers
@@ -772,10 +762,6 @@ quoter
 quoters
 quotes
 quoth
-quoted
-quoter
-quoters
-quotes
 quoteworthy
 quotha
 quotidian

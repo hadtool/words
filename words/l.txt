@@ -57,4 +57,3 @@ lump
 lunar
 lung
 lying
-manage

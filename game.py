@@ -81,12 +81,14 @@ async def _warning_coroutine(bot, chat_id: int, seconds: int):
     await asyncio.sleep(seconds)
     st = game_sessions.get(chat_id)
     if st and st["active"]:
-        await bot.send_message(
-            chat_id,
-            f"⚠️ Осталось *{WARNING_TIME} секунд!* Слово на "
-            f"*«{st['last_word'][-1].upper()}»*",
-            parse_mode="Markdown"
-        )
+        if st["last_word"] is None:
+            text = f"⚠️ Осталось *{WARNING_TIME} секунд!* Напиши первое слово."
+        else:
+            text = (
+                f"⚠️ Осталось *{WARNING_TIME} секунд!* Слово на "
+                f"*«{st['last_word'][-1].upper()}»*"
+            )
+        await bot.send_message(chat_id, text, parse_mode="Markdown")
 
 
 async def _timeout_coroutine(ctx: ContextTypes.DEFAULT_TYPE, chat_id: int):
@@ -125,6 +127,7 @@ def start_timers(ctx: ContextTypes.DEFAULT_TYPE, chat_id: int, st: dict):
 async def cmd_start_game(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
     chat_id = update.effective_chat.id
     user = update.effective_user
+    db.register_user(user.id, user.first_name, user.username)
 
     st = get_session(chat_id, user)
     cancel_timers(st)
@@ -142,7 +145,7 @@ async def cmd_start_game(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
         f"Я отвечу словом на его последнюю букву.\n"
         f"⏱ На каждый ход *{TURN_TIMEOUT} секунд*!"
     )
-    await update.message.reply_text(msg, reply_markup=game_keyboard(), parse_mode="Markdown")
+    await update.effective_message.reply_text(msg, reply_markup=game_keyboard(), parse_mode="Markdown")
     await adm.log_bot_reply(ctx.bot, user, msg)
     start_timers(ctx, chat_id, st)
 
@@ -155,10 +158,6 @@ async def handle_word(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
 
     raw = update.message.text.strip()
     await adm.log_user_message(ctx.bot, user, raw)
-
-    # Режим ожидания текста рассылки
-    if ctx.user_data.get("waiting_broadcast") and user.id in ctx.bot_data.get("admins", []):
-        pass  # handled in bot.py
 
     if not st["active"]:
         reply = "Игра не запущена. Напиши /start_game 🎮"

@@ -1,5 +1,7 @@
 # 🎮 Word Chain Bot
 
+Версия 2.16.
+
 Телеграм-бот для игры в цепочку английских слов.
 
 ## 📁 Структура проекта
@@ -7,7 +9,7 @@
 ```
 wordbot/
 ├── bot.py          — главный файл, запускать его
-├── config.py       — ВСЕ настройки (токен, айди, таймеры)
+├── config.py       — настройки (версия, айди, таймеры)
 ├── game.py         — логика игры
 ├── admin.py        — админ-панель и рассылка
 ├── word_loader.py  — загрузка слов из файлов
@@ -23,25 +25,34 @@ wordbot/
 
 ## ⚙️ Установка
 
+Нужен **Python 3.10+**.
+
 ### 1. Установи библиотеку
-```powershell
-pip install python-telegram-bot --upgrade
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
 ```
 
-### 2. Настрой config.py
+### 2. Задай токен и настрой config.py
 
-Открой `config.py` и заполни:
+Токен от @BotFather задаётся переменной окружения `BOT_TOKEN`:
+
+```bash
+export BOT_TOKEN="1234567890:AAF..."
+```
+
+В `config.py` укажи:
 
 ```python
-BOT_TOKEN = "1234567890:AAF..."   # токен от @BotFather
-
 ADMIN_IDS = [123456789]           # твой Telegram ID (узнать у @userinfobot)
 
 LOG_CHAT_ID = -1001234567890      # ID группы для логов (или None)
 ```
 
 ### 3. Запуск
-```powershell
+```bash
+source .venv/bin/activate
 python bot.py
 ```
 

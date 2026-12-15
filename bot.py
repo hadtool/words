@@ -9,7 +9,7 @@ from telegram.ext import (
     Application, CommandHandler, MessageHandler,
     CallbackQueryHandler, ContextTypes, filters
 )
-from config import BOT_TOKEN, LOG_FILE, ADMIN_IDS
+from config import BOT_TOKEN, LOG_FILE, ADMIN_IDS, VERSION
 import database as db
 import word_loader
 import game
@@ -25,6 +25,7 @@ logging.basicConfig(
         logging.StreamHandler(),
     ]
 )
+logging.getLogger("httpx").setLevel(logging.WARNING)
 log = logging.getLogger(__name__)
 
 
@@ -82,13 +83,13 @@ async def cmd_leaderboard(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
         )
     if not top:
         lines.append("Пока никто не играл. Будь первым! 🎮")
-    await update.message.reply_text("\n".join(lines), parse_mode="Markdown")
+    await update.effective_message.reply_text("\n".join(lines), parse_mode="Markdown")
 
 
 # ── /rules ────────────────────────────────────────────────────────────────────
 
 async def cmd_rules(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
-    await update.message.reply_text(
+    await update.effective_message.reply_text(
         "📖 *Правила Word Chain*\n\n"
         "1. Напиши любое английское слово (≥3 букв)\n"
         "2. Бот отвечает словом на *последнюю букву* твоего\n"
@@ -123,45 +124,11 @@ async def handle_callback(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
     await query.answer()
 
     if data == "start_game":
-        user = update.effective_user
-        db.register_user(user.id, user.first_name, user.username)
-        st = game.get_session(update.effective_chat.id, user)
-        game.cancel_timers(st)
-        st.update({
-            "active": True, "last_word": None, "used_words": set(),
-            "score": 0, "streak": 0, "hint_count": 0,
-            "start_time": __import__("datetime").datetime.now(),
-            "player_id": user.id, "player_name": user.first_name,
-        })
-        from config import TURN_TIMEOUT
-        msg = (
-            f"🎮 *Игра началась, {user.first_name}!*\n\n"
-            f"Напиши любое английское слово (мин. 3 буквы).\n"
-            f"⏱ На каждый ход *{TURN_TIMEOUT} секунд*!"
-        )
-        await query.message.reply_text(msg, reply_markup=game.game_keyboard(), parse_mode="Markdown")
-        game.start_timers(ctx, update.effective_chat.id, st)
-
+        await game.cmd_start_game(update, ctx)
     elif data == "leaderboard":
-        top = db.get_leaderboard(10)
-        medals = ["🥇","🥈","🥉"]
-        lines = ["🏆 *Таблица лидеров*\n"]
-        for i, (uid, d) in enumerate(top):
-            m = medals[i] if i < 3 else f"{i+1}."
-            lines.append(f"{m} *{d['name']}* — {d['total_score']} очков")
-        if not top:
-            lines.append("Пока пусто!")
-        await query.message.reply_text("\n".join(lines), parse_mode="Markdown")
-
+        await cmd_leaderboard(update, ctx)
     elif data == "rules":
-        await query.message.reply_text(
-            "📖 *Правила:*\n"
-            "• Английские слова ≥3 букв\n"
-            "• Каждое — на последнюю букву предыдущего\n"
-            "• 30 сек на ход, предупреждение за 5 сек\n"
-            "• +10 очков, ×2 (серия 5+), ×3 (серия 10+)",
-            parse_mode="Markdown"
-        )
+        await cmd_rules(update, ctx)
 
 
 # ── Обработчик текста (слова + рассылка) ─────────────────────────────────────
@@ -210,8 +177,8 @@ def main():
     app.add_handler(CallbackQueryHandler(handle_callback))
     app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, handle_text))
 
-    log.info("Бот запущен!")
-    print("✅ Бот запущен! Нажми Ctrl+C для остановки.")
+    log.info(f"Бот запущен! Версия {VERSION}")
+    print(f"✅ Бот запущен! Версия {VERSION}. Нажми Ctrl+C для остановки.")
     app.run_polling(drop_pending_updates=True)
 
 
